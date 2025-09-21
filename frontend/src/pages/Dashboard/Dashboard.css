@@ -1,0 +1,197 @@
+.dashboard-landing {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 2rem;
+  min-height: calc(100vh - 70px); /* Restar altura del header */
+}
+
+/* Main Content */
+.landing-main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-panel {
+  background: #2d5016;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.panel-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* Pig Image Section */
+.pig-image-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.pig-image {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+/* Animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Content Section */
+.content-section {
+  color: white;
+  text-align: left;
+}
+
+.welcome-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.welcome-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+
+/* Salary Form */
+.salary-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.salary-input-container {
+  position: relative;
+  background: #ffecb3;
+  border-radius: 15px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.salary-input-container:focus-within {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.dollar-icon {
+  color: #4caf50;
+  font-size: 1.5rem;
+}
+
+.salary-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1.2rem;
+  color: #333;
+  outline: none;
+}
+
+.salary-input::placeholder {
+  color: #666;
+}
+
+.start-saving-btn {
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.start-saving-btn:hover {
+  background: #f57c00;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 152, 0, 0.3);
+}
+
+.start-saving-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .panel-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .pig-image {
+    max-height: 300px;
+  }
+  
+  .welcome-text h1,
+  .welcome-text h2 {
+    font-size: 2rem;
+  }
+  
+  .main-panel {
+    padding: 2rem;
+  }
+  
+  .landing-header {
+    padding: 1rem;
+  }
+  
+  .logo-text {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-text h1,
+  .welcome-text h2 {
+    font-size: 1.5rem;
+  }
+  
+  .pig-image {
+    max-height: 250px;
+  }
+  
+  .main-panel {
+    padding: 1.5rem;
+  }
+  
+  .salary-input-container {
+    padding: 0.8rem 1rem;
+  }
+  
+  .start-saving-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,249 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--light-gray);
+}
+
+.main-content {
+  flex: 1;
+  padding: var(--spacing-xl) 0;
+  min-height: calc(100vh - 70px);
+}
+
+.main-content .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+/* Dashboard specific styles */
+.dashboard-layout {
+  background: linear-gradient(135deg, #2d5016 0%, #3a6b1f 100%);
+}
+
+.dashboard-main {
+  padding: 0 !important;
+  background: transparent;
+}
+
+.dashboard-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+/* Expenses page specific styles */
+.expenses-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.expenses-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.expenses-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Achievements page specific styles */
+.achievements-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.achievements-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.achievements-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Statistics page specific styles */
+.statistics-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.statistics-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.statistics-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Methodologies page specific styles */
+.methodologies-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.methodologies-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.methodologies-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Settings page specific styles */
+.settings-layout {
+  background: #3a6b1f;
+  margin: 0;
+  padding: 0;
+}
+
+.settings-main {
+  padding: 0 !important;
+  background: #3a6b1f;
+  margin: 0;
+}
+
+.settings-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #3a6b1f;
+}
+
+/* Methods page specific styles */
+.methods-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.methods-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.methods-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Method pages specific styles */
+.method-layout {
+  background: #2d5016;
+  margin: 0;
+  padding: 0;
+}
+
+.method-main {
+  padding: 0 !important;
+  background: #2d5016;
+  margin: 0;
+}
+
+.method-container {
+  padding: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: #2d5016;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    padding: var(--spacing-lg) 0;
+  }
+
+  .main-content .container {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .dashboard-main {
+    padding: 0 !important;
+  }
+  
+  .dashboard-container {
+    padding: 0 !important;
+  }
+  
+  .expenses-main {
+    padding: 0 !important;
+  }
+  
+  .expenses-container {
+    padding: 0 !important;
+  }
+  
+  .achievements-main {
+    padding: 0 !important;
+  }
+  
+  .achievements-container {
+    padding: 0 !important;
+  }
+  
+  .statistics-main {
+    padding: 0 !important;
+  }
+  
+  .statistics-container {
+    padding: 0 !important;
+  }
+  
+  .methodologies-main {
+    padding: 0 !important;
+  }
+  
+  .methodologies-container {
+    padding: 0 !important;
+  }
+  
+  .settings-main {
+    padding: 0 !important;
+  }
+  
+  .settings-container {
+    padding: 0 !important;
+  }
+  
+  .methods-main {
+    padding: 0 !important;
+  }
+  
+  .methods-container {
+    padding: 0 !important;
+  }
+  
+  .method-main {
+    padding: 0 !important;
+  }
+  
+  .method-container {
+    padding: 0 !important;
+  }
+}
